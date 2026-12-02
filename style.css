@@ -807,6 +807,7 @@ footer p {
     }
 }
 
+
 /* NESTMARKET SCREENSHOT GALLERY */
 
 .nestmarket-gallery {
@@ -817,14 +818,14 @@ footer p {
     align-items: start;
 }
 
-.nestmarket-gallery-item img {
-    display: block;
-    width: 100%;
-    height: 155px;
-    max-width: 100%;
-    object-fit: contain;
-    object-position: center;
-    border-radius: 7px;
+.nestmarket-gallery-item {
+    background: #F3F0E8;
+    padding: 8px;
+    border-radius: 12px;
+    overflow: hidden;
+    text-align: center;
+    min-width: 0;
+    transition: 0.3s ease;
 }
 
 .nestmarket-gallery-item:hover {
@@ -835,7 +836,7 @@ footer p {
 .nestmarket-gallery-item img {
     display: block;
     width: 100%;
-    height: 210px;
+    height: 155px;
     max-width: 100%;
     object-fit: contain;
     object-position: center;
@@ -859,6 +860,7 @@ footer p {
         height: 145px;
     }
 }
+
 
 
 
