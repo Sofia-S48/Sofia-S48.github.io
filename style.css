@@ -807,5 +807,58 @@ footer p {
     }
 }
 
+/* NESTMARKET SCREENSHOT GALLERY */
+
+.nestmarket-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+    margin: 22px 0;
+    align-items: start;
+}
+
+.nestmarket-gallery-item {
+    background: #F3F0E8;
+    padding: 8px;
+    border-radius: 12px;
+    overflow: hidden;
+    text-align: center;
+    min-width: 0;
+    transition: 0.3s ease;
+}
+
+.nestmarket-gallery-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(52, 77, 62, 0.2);
+}
+
+.nestmarket-gallery-item img {
+    display: block;
+    width: 100%;
+    height: 210px;
+    max-width: 100%;
+    object-fit: contain;
+    object-position: center;
+    border-radius: 7px;
+}
+
+.nestmarket-gallery-item span {
+    display: block;
+    color: #344D3E;
+    font-size: 0.72rem;
+    font-weight: 600;
+    padding: 9px 2px 4px;
+}
+
+@media (max-width: 650px) {
+    .nestmarket-gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .nestmarket-gallery-item img {
+        height: 180px;
+    }
+}
+
 
 
