@@ -374,54 +374,64 @@ section {
 
 /* PROJECTS */
 
-.section-description {
-    color: var(--muted);
-    margin-bottom: 40px;
-}
+
+/* PROJECTS */
 
 .projects-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 22px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    margin-top: 40px;
+    align-items: stretch;
 }
 
 .project-card {
-    background: var(--surface);
+    background: linear-gradient(145deg, #25212F, #1D1A25);
     border: 1px solid var(--border);
-    border-radius: 14px;
-    padding: 18px;
-    transition: 0.3s;
+    border-radius: 16px;
+    padding: 22px;
+    transition: 0.3s ease;
 }
 
 .project-card:hover {
-    transform: translateY(-7px);
+    transform: translateY(-6px);
     border-color: var(--purple);
+    box-shadow: 0 15px 35px rgba(155, 109, 255, 0.12);
 }
 
 .project-visual {
-    height: 160px;
-    border-radius: 10px;
+    height: 180px;
+    border-radius: 12px;
     display: flex;
     align-items: center;
     justify-content: center;
     margin-bottom: 22px;
-    font-size: 4rem;
+    font-size: 4.5rem;
     font-family: 'Space Grotesk', sans-serif;
 }
 
 .project-purple {
-    background: linear-gradient(135deg, #59358B, #211536);
+    background: radial-gradient(circle at 50% 40%, #7546B8, #291A40 75%);
     color: #E3D4FF;
 }
 
 .project-blue {
-    background: linear-gradient(135deg, #394E83, #1B223A);
+    background: radial-gradient(circle at 50% 40%, #53699C, #20283E 75%);
     color: #D2DFFF;
 }
 
-.project-pink {
-    background: linear-gradient(135deg, #81466E, #301E35);
-    color: #FFD8F1;
+.project-status {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    width: fit-content;
+    padding: 6px 11px;
+    border-radius: 20px;
+    background: rgba(155, 109, 255, 0.1);
+    color: var(--lavender);
+    font-size: 0.68rem;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
 }
 
 .project-number {
@@ -433,29 +443,64 @@ section {
 
 .project-card h3 {
     font-family: 'Space Grotesk', sans-serif;
-    font-size: 1.3rem;
-    margin-bottom: 10px;
+    font-size: 1.5rem;
+    margin-bottom: 12px;
 }
 
 .project-card > p:not(.project-number) {
     color: var(--muted);
     font-size: 0.9rem;
-    min-height: 115px;
+    margin-bottom: 20px;
+}
+
+.contribution {
+    border-top: 1px solid var(--border);
+    padding-top: 20px;
+    margin-top: 20px;
+}
+
+.contribution h4 {
+    font-family: 'Space Grotesk', sans-serif;
+    color: var(--lavender);
+    font-size: 0.95rem;
+    margin-bottom: 12px;
+}
+
+.contribution ul {
+    padding-left: 19px;
+    color: var(--muted);
+    font-size: 0.85rem;
+}
+
+.contribution li {
+    margin-bottom: 9px;
+    padding-left: 4px;
+}
+
+.contribution li::marker {
+    color: var(--purple);
 }
 
 .project-tags {
     display: flex;
-    gap: 7px;
+    gap: 8px;
     flex-wrap: wrap;
-    margin-top: 20px;
+    margin-top: 22px;
 }
 
 .project-tags span {
-    padding: 5px 10px;
-    border-radius: 5px;
-    background: var(--surface-light);
+    padding: 6px 11px;
+    border-radius: 6px;
+    background: rgba(155, 109, 255, 0.09);
+    border: 1px solid rgba(155, 109, 255, 0.2);
     color: var(--lavender);
-    font-size: 0.7rem;
+    font-size: 0.72rem;
+}
+
+@media (max-width: 950px) {
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
 }
 
 /* CONTACT */
