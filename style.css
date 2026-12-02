@@ -752,3 +752,54 @@ footer p {
     }
 }
 
+
+/* AURATUNE SCREENSHOT GALLERY */
+
+.auratune-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.gallery-item {
+    background: #F3F0E8;
+    padding: 7px;
+    border-radius: 12px;
+    overflow: hidden;
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+.gallery-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(155, 109, 255, 0.2);
+}
+
+.gallery-item img {
+    display: block;
+    width: 100%;
+    height: 190px;
+    object-fit: contain;
+    border-radius: 7px;
+}
+
+.gallery-item span {
+    display: block;
+    color: #51475D;
+    font-size: 0.7rem;
+    font-weight: 600;
+    padding: 8px 2px 3px;
+}
+
+@media (max-width: 650px) {
+    .auratune-gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .gallery-item img {
+        height: 170px;
+    }
+}
+
+
